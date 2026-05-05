@@ -1,0 +1,6 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#f0f2f5}
+#app{min-height:100vh}
+.el-card{margin-bottom:16px}
+.risk-level-L1{color:#13c2c2}.risk-level-L2{color:#1890ff}
+.risk-level-L3{color:#faad14}.risk-level-L4{color:#f5222d}

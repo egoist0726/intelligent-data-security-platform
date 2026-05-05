@@ -1,0 +1,38 @@
+{
+  "methods": {
+    "none": {
+      "description": "不处理",
+      "applicable": "L1"
+    },
+    "partial": {
+      "description": "部分隐藏，保留首尾",
+      "applicable": "L2",
+      "examples": {
+        "工号": "EMP001234 → EMP****"
+      }
+    },
+    "replace": {
+      "description": "替换关键信息",
+      "applicable": "L3",
+      "examples": {
+        "手机号": "13812345678 → 138****5678",
+        "邮箱": "zhang@co.com → z***@co.com"
+      }
+    },
+    "full_mask": {
+      "description": "完全遮盖",
+      "applicable": "L4",
+      "examples": {
+        "身份证": "330102199001011234 → 3301********1234",
+        "密码": "abc123 → ******"
+      }
+    },
+    "generalize": {
+      "description": "泛化处理",
+      "applicable": "L2-L3",
+      "examples": {
+        "地址": "西湖区XX路1号 → 杭州市西湖区"
+      }
+    }
+  }
+}

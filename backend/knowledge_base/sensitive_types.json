@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "standard": "GB/T 35273-2020 信息安全技术 个人信息安全规范",
+  "categories": {
+    "个人身份信息": {
+      "level": "L3",
+      "fields": [
+        "姓名",
+        "身份证号",
+        "护照号",
+        "驾驶证号",
+        "社保号",
+        "出生日期",
+        "性别",
+        "民族"
+      ],
+      "mask_default": "replace",
+      "regulation": "个人信息保护法 第28条"
+    },
+    "个人生物识别信息": {
+      "level": "L4",
+      "fields": [
+        "人脸图像",
+        "指纹",
+        "声纹",
+        "虹膜",
+        "掌纹"
+      ],
+      "mask_default": "full_mask",
+      "regulation": "个人信息保护法 第28条"
+    },
+    "联系方式": {
+      "level": "L3",
+      "fields": [
+        "手机号",
+        "固定电话",
+        "电子邮箱",
+        "QQ号",
+        "微信号",
+        "家庭地址",
+        "通讯地址"
+      ],
+      "mask_default": "replace",
+      "regulation": "GB/T 35273-2020 第5.4条"
+    },
+    "金融信息": {
+      "level": "L4",
+      "fields": [
+        "银行卡号",
+        "银行账户",
+        "交易记录",
+        "财产状况",
+        "信贷记录"
+      ],
+      "mask_default": "full_mask",
+      "regulation": "金融数据安全分级指南"
+    },
+    "账号凭证": {
+      "level": "L4",
+      "fields": [
+        "系统账号",
+        "登录密码",
+        "API密钥",
+        "Access Token",
+        "数字证书"
+      ],
+      "mask_default": "full_mask",
+      "regulation": "网络安全法 第42条"
+    },
+    "商业秘密": {
+      "level": "L4",
+      "fields": [
+        "合同条款",
+        "定价策略",
+        "客户名单",
+        "供应商信息",
+        "技术方案",
+        "财务报表"
+      ],
+      "mask_default": "full_mask",
+      "regulation": "反不正当竞争法 第9条"
+    },
+    "内部业务信息": {
+      "level": "L2",
+      "fields": [
+        "员工工号",
+        "部门组织",
+        "内部流程",
+        "会议纪要",
+        "培训材料"
+      ],
+      "mask_default": "partial",
+      "regulation": "企业内部数据管理规范"
+    }
+  }
+}
